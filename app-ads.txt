@@ -1,0 +1,14 @@
+# HeroForge Defense (이세계 용사 대전) — app-ads.txt
+# Package: com.heroforge.defense
+# Developer: RuneANim
+#
+# SETUP BEFORE PUBLISHING TO GOOGLE PLAY / ADMOB:
+# 1. Sign in to Google AdMob (https://apps.admob.com/) -> Settings -> Account Information.
+# 2. Copy your Publisher ID (format: pub-1234567890123456).
+# 3. Replace "pub-XXXXXXXXXXXXXXXX" below with your actual Publisher ID.
+# 4. Ensure this file is hosted at the root of your developer website domain:
+#    https://<your-domain>/app-ads.txt
+#    (If hosting via GitHub Pages project site, use a custom domain or username.github.io root repo
+#    so /app-ads.txt resolves at the domain root as required by the IAB app-ads.txt specification.)
+
+google.com, pub-7467785422016461, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>개인정보처리방침 · Privacy Policy — 이세계 용사 대전 (HeroForge Defense)</title>
+  <meta name="description" content="RuneANim 이세계 용사 대전(HeroForge Defense, com.heroforge.defense) 개인정보처리방침 및 Privacy Policy" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get("lang");
+        var saved = localStorage.getItem("hf_site_lang");
+        var lang = (q === "en" || q === "ko") ? q : ((saved === "en" || saved === "ko") ? saved : "ko");
+        document.documentElement.setAttribute("data-lang", lang);
+        document.documentElement.setAttribute("lang", lang);
+        document.documentElement.classList.add("js-lang-ready");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-crest">HF</span>
+        <span>이세계 용사 대전 · HeroForge Defense</span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="index.html">Support Hub</a>
+          <a class="nav-link active" href="privacy.html">Privacy</a>
+          <a class="nav-link" href="terms.html">Terms</a>
+          <a class="nav-link" href="delete-account.html">Delete Account</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="true">KO</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KOREAN -->
+    <section data-lang-section="ko">
+      <div class="hero-card">
+        <div class="badge-row">
+          <span class="badge gold">개인정보처리방침 (Privacy Policy)</span>
+          <span class="badge">시행일: 2026-12-30</span>
+          <span class="badge">대상 앱: 이세계 용사 대전 (<code>com.heroforge.defense</code>)</span>
+        </div>
+        <h1>개인정보처리방침</h1>
+        <p class="subtitle">
+          <strong>RuneANim</strong>(이하 "개발사")는 「개인정보 보호법」(PIPA), 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」, GDPR 및 Google Play 정책을 준수하며, 이용자의 개인정보를 안전하게 처리합니다.
+        </p>
+      </div>
+
+      <h2>1. 개발사 및 앱 정보</h2>
+      <div class="card">
+        <ul>
+          <li><strong>개발사(개인정보처리자):</strong> RuneANim</li>
+          <li><strong>서비스명 / 패키지 ID:</strong> 이세계 용사 대전 (HeroForge Defense) / <code>com.heroforge.defense</code></li>
+          <li><strong>개인정보 보호 및 고객지원 문의:</strong> <a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <h2>2. 수집하는 정보 항목 및 수집 방법</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th>수집 항목</th>
+              <th>수집 방법 및 비고</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>계정 및 인증 식별자</td>
+              <td>Unity Gaming Services(UGS) 익명 플레이어 ID, Google Play Games Services(GPGS) 플레이어 ID 및 연동 토큰(연동 시)</td>
+              <td>앱 최초 실행 시 자동 생성 또는 이용자의 GPGS 계정 연동 선택 시 수집 (이메일·전화번호·실명 직접 수집 없음)</td>
+            </tr>
+            <tr>
+              <td>프로필 및 클라우드 저장 데이터</td>
+              <td>이용자가 설정한 닉네임(최대 20자), 게임 진행 상태(스테이지·영웅·유물·룬·재화·우편함·쿠폰/출석/패스 기록)</td>
+              <td>UGS Cloud Save 및 Cloud Code를 통해 자동 동기화</td>
+            </tr>
+            <tr>
+              <td>리더보드 및 소셜 정보</td>
+              <td>닉네임, 스테이지·주간 레이드 점수, 덱 쇼케이스 구성 및 좋아요 여부</td>
+              <td>스테이지/레이드 기록 제출 시 UGS Leaderboards에 저장</td>
+            </tr>
+            <tr>
+              <td>인앱 결제 및 거래 기록</td>
+              <td>Google Play 결제 토큰(<code>purchaseToken</code>), 주문 번호(<code>orderId</code>), 상품 SKU, 패키지명, 검증 시각</td>
+              <td>결제 검증(<code>VerifyGooglePlayPurchase</code>) 및 중복 지급 방지용. 신용카드·계좌 번호는 Google Play만 처리하며 개발사는 저장하지 않음</td>
+            </tr>
+            <tr>
+              <td>광고 식별자 (보상형 광고 활성화 시)</td>
+              <td>Android 광고 ID(AAID), 광고 노출·시청 완료 및 보상 지급 이력(<code>ad_daily_ledger</code>)</td>
+              <td>보상형 광고 시청 선택 시 Google AdMob / UMP 동의 프레임워크를 통해 처리</td>
+            </tr>
+            <tr>
+              <td>게임플레이 분석 및 보안(선택·최소화)</td>
+              <td>세션당 최대 200건의 비식별 게임플레이 이벤트(UGS Analytics, 활성화 시), 부정행위 탐지 플래그(<code>cheat_flags</code>), 앱 버전</td>
+              <td>서비스 안정화, 밸런스 개선 및 어뷰징 방지를 위해 서버에서 최소한으로 처리</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. 개인정보의 처리 목적</h2>
+      <div class="card">
+        <ul>
+          <li>이용자 식별, 게스트/GPGS 계정 연동 및 기기 변경 시 클라우드 세이브 복원</li>
+          <li>스테이지·주간 레이드 순위 산정, 보상 정산 및 우편함/쿠폰 보상 지급</li>
+          <li>Google Play 인앱 결제 영수증 서버 검증, 상품 지급, 중복 청구 및 부정 결제 방지</li>
+          <li>보상형 광고 시청에 따른 게임 내 보상 지급 및 일일 횟수 검증</li>
+          <li>오류 분석, 서버 점검/밸런스 원격 구성(Remote Config) 및 비정상 행위(치트·변조) 방지</li>
+          <li>고객지원 문의 응대, 계정 삭제 요청 처리 및 분쟁 해결</li>
+        </ul>
+      </div>
+
+      <h2>4. 개인정보 처리 위탁 및 제3자 제공 · 국외 이전</h2>
+      <p>개발사는 이용자의 개인정보를 무단으로 판매하거나 제3자에게 제공하지 않습니다. 다만, 안정적인 클라우드·인증·결제·광고 제공을 위해 아래 외부 서비스 제공자(수탁자)의 SDK 및 서버를 사용하며, 이 과정에서 데이터가 대한민국 외(미국 등 글로벌 서버)로 전송·처리될 수 있습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>제공업체</th>
+              <th>제공/위탁 서비스</th>
+              <th>처리 항목 및 목적</th>
+              <th>개인정보처리방침</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Unity Technologies</td>
+              <td>Unity Gaming Services (Authentication, Cloud Save, Cloud Code, Leaderboards, Remote Config, Analytics)</td>
+              <td>플레이어 ID, 닉네임, 게임 세이브, 리더보드 점수, 비식별 게임플레이 이벤트</td>
+              <td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Google LLC</td>
+              <td>Google Play Games Services, Google Play Billing, Google AdMob &amp; UMP</td>
+              <td>GPGS ID(연동 시), 결제 토큰·주문번호, AAID 및 광고 상호작용(보상형 광고 시)</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>5. 보유 기간 및 파기 절차</h2>
+      <div class="card">
+        <ul>
+          <li><strong>원칙:</strong> 이용자의 계정 및 클라우드 데이터는 서비스 이용 기간 동안 보관되며, 이용자가 <a href="delete-account.html">계정 탈퇴</a>를 실행하면 지체 없이 복구 불가능한 방식으로 영구 삭제됩니다.</li>
+          <li><strong>웹/이메일 삭제 요청:</strong> 앱을 삭제한 경우 <a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a>으로 삭제 요청 시 본인/계정 확인 후 <strong>7일 이내</strong>에 파기합니다.</li>
+          <li><strong>법령에 따른 보존:</strong> 「전자상거래 등에서의 소비자보호에 관한 법률」 등 관계 법령에 따라 아래 기록은 별도 분리 보관 후 기간 만료 시 파기합니다.
+            <ul>
+              <li>계약 또는 청약철회 등에 관한 기록: <strong>5년</strong></li>
+              <li>대금결제 및 재화 등의 공급에 관한 기록: <strong>5년</strong></li>
+              <li>소비자의 불만 또는 분쟁처리에 관한 기록: <strong>3년</strong></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <h2>6. 아동의 개인정보 보호</h2>
+      <div class="card">
+        <p>본 게임은 만 13세 미만(대한민국 「개인정보 보호법」상 만 14세 미만) 아동을 대상으로 설계되지 않았으며, 법정대리인의 동의 없이 아동의 개인정보를 의도적으로 수집하지 않습니다. 만 14세 미만 아동의 정보가 수집된 사실을 인지한 경우 <a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a>으로 연락 주시면 즉시 확인 후 삭제합니다.</p>
+      </div>
+
+      <h2>7. 이용자의 권리 및 행사 방법 (PIPA · GDPR)</h2>
+      <div class="card">
+        <ul>
+          <li><strong>열람·정정·삭제·처리정지 요구권:</strong> 앱 내 <code>설정 &gt; 계정 · 클라우드</code>에서 닉네임 변경, ID/CS 정보 확인 및 즉시 계정 탈퇴가 가능하며, 이메일로도 권리를 행사할 수 있습니다.</li>
+          <li><strong>맞춤형 광고 거부(Opt-out):</strong> Android 기기 <code>설정 &gt; Google &gt; 광고 &gt; 광고 ID 재설정/삭제</code> 또는 앱 내 동의 화면(UMP, 해당 지역)에서 맞춤형 광고 수신을 거부할 수 있습니다.</li>
+          <li><strong>보안 조치:</strong> 모든 클라우드 통신은 HTTPS(TLS) 암호화 전송을 사용하며, 보호 데이터(<code>Protected Item</code>)는 서버 측 Cloud Code를 통해서만 검증·갱신됩니다.</li>
+        </ul>
+      </div>
+
+      <h2>8. 개인정보 보호책임자 및 고지 변경</h2>
+      <div class="card">
+        <ul>
+          <li><strong>문의처:</strong> RuneANim 고객지원 및 개인정보 보호 담당 (<a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a>)</li>
+          <li>본 방침이 법령·서비스 변경에 따라 수정되는 경우 본 페이지와 앱 내 공지를 통해 사전에 안내합니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ENGLISH -->
+    <section data-lang-section="en">
+      <div class="hero-card">
+        <div class="badge-row">
+          <span class="badge gold">Privacy Policy</span>
+          <span class="badge">Effective Date: 2026-12-30</span>
+          <span class="badge">App: HeroForge Defense (<code>com.heroforge.defense</code>)</span>
+        </div>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          <strong>RuneANim</strong> ("we", "our", "us") respects your privacy and handles personal data in compliance with the Korean Personal Information Protection Act (PIPA), GDPR, CCPA, and Google Play policies.
+        </p>
+      </div>
+
+      <h2>1. Developer &amp; Contact Information</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Developer / Data Controller:</strong> RuneANim</li>
+          <li><strong>Application / Package ID:</strong> HeroForge Defense (이세계 용사 대전) / <code>com.heroforge.defense</code></li>
+          <li><strong>Privacy &amp; Support Contact:</strong> <a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <h2>2. Data We Collect</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Specific Data Elements</th>
+              <th>Collection Method &amp; Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Account &amp; Authentication Identifiers</td>
+              <td>Unity Gaming Services (UGS) Anonymous Player ID; optional Google Play Games Services (GPGS) Player ID &amp; auth link token</td>
+              <td>Generated automatically on first launch or when you choose to link GPGS. We do not directly collect names, phone numbers, or email addresses inside the app.</td>
+            </tr>
+            <tr>
+              <td>Profile &amp; Cloud Save Data</td>
+              <td>Chosen display nickname (up to 20 characters), Cloud Save game progress (stages, heroes, relics, runes, currencies, mailbox, passes, attendance)</td>
+              <td>Synced via UGS Cloud Save and Cloud Code for cross-device restore.</td>
+            </tr>
+            <tr>
+              <td>Leaderboards &amp; Showcase</td>
+              <td>Display name, campaign stage &amp; weekly raid scores, team showcase formation &amp; likes</td>
+              <td>Submitted to UGS Leaderboards when you clear stages or participate in Weekly Raid.</td>
+            </tr>
+            <tr>
+              <td>In-App Purchase Records</td>
+              <td>Google Play Billing <code>purchaseToken</code>, <code>orderId</code>, product SKU, package name, verification timestamp</td>
+              <td>Processed via Cloud Code (<code>VerifyGooglePlayPurchase</code>) for receipt validation and idempotency. Payment card/bank details are handled solely by Google Play.</td>
+            </tr>
+            <tr>
+              <td>Advertising Identifiers (when Rewarded Ads are enabled)</td>
+              <td>Android Advertising ID (AAID), ad view completion status, daily ad cap ledger (<code>ad_daily_ledger</code>)</td>
+              <td>Processed via Google AdMob &amp; Google UMP consent framework only when optional rewarded ads are enabled and watched.</td>
+            </tr>
+            <tr>
+              <td>Optional Gameplay Analytics &amp; Anti-Cheat</td>
+              <td>Non-PII gameplay events (UGS Analytics, when enabled, capped at 200 events/session), integrity flags (<code>cheat_flags</code>), app version</td>
+              <td>Used strictly for stability, game balancing, and anti-tamper protection.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Purpose of Processing</h2>
+      <div class="card">
+        <ul>
+          <li>Authenticate player sessions, support GPGS account linking, and restore Cloud Save progress across devices.</li>
+          <li>Operate Stage &amp; Weekly Raid leaderboards, seasonal settlements, and in-game mailbox/coupon rewards.</li>
+          <li>Verify Google Play Billing purchases server-side, prevent duplicate grants, and detect fraudulent receipts.</li>
+          <li>Deliver optional rewarded ad bonuses and enforce daily placement caps.</li>
+          <li>Maintain service availability, apply Remote Config updates, prevent cheating, and resolve customer support requests.</li>
+        </ul>
+      </div>
+
+      <h2>4. Third-Party Processors &amp; International Transfers</h2>
+      <p>We do not sell your personal data. To operate the game backend, billing verification, and optional rewarded ads, data may be processed by the following service providers (including servers outside your country, such as the United States):</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>Services Used</th>
+              <th>Data Processed</th>
+              <th>Policy Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Unity Technologies</td>
+              <td>Unity Gaming Services (Authentication, Cloud Save, Cloud Code, Leaderboards, Remote Config, Analytics)</td>
+              <td>Player ID, nickname, game save state, leaderboard scores, non-PII gameplay events</td>
+              <td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Google LLC</td>
+              <td>Google Play Games Services, Google Play Billing, Google AdMob &amp; UMP</td>
+              <td>GPGS Player ID (if linked), purchase tokens &amp; order IDs, AAID &amp; ad events (when ads are active)</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>5. Retention &amp; Deletion</h2>
+      <div class="card">
+        <ul>
+          <li><strong>Account Lifetime:</strong> Gameplay and profile data are retained while your account remains active.</li>
+          <li><strong>Immediate In-App Deletion:</strong> Using the in-app deletion flow permanently deletes your Cloud Save keys and Unity Authentication account immediately. See <a href="delete-account.html?lang=en">Account &amp; Data Deletion</a>.</li>
+          <li><strong>Web / Email Deletion Request:</strong> If you uninstalled the app, email <a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a>; verified requests are completed within <strong>7 days</strong>.</li>
+          <li><strong>Statutory Retention:</strong> Where required by applicable law (e.g., Korean Act on Consumer Protection in Electronic Commerce), isolated payment, contract/withdrawal records (5 years), and dispute records (3 years) are retained solely for legal compliance and then purged.</li>
+        </ul>
+      </div>
+
+      <h2>6. Children's Privacy</h2>
+      <div class="card">
+        <p>HeroForge Defense is not directed to children under 13 (or under 14 in South Korea without verifiable parental consent). We do not knowingly collect personal information from children. If you believe a child has provided personal data to us, contact <a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a> for prompt deletion.</p>
+      </div>
+
+      <h2>7. Your Rights (GDPR / CCPA / Korean PIPA)</h2>
+      <div class="card">
+        <ul>
+          <li>You have the right to access, correct, delete, or restrict processing of your data, and to withdraw consent at any time.</li>
+          <li>You may reset or opt out of personalized advertising in Android <code>Settings &gt; Google &gt; Ads</code> or via the in-app UMP consent prompt where applicable.</li>
+          <li>All backend network traffic is encrypted in transit via HTTPS/TLS, and protected save records are mutated exclusively via server-side Cloud Code.</li>
+        </ul>
+      </div>
+
+      <h2>8. Contact &amp; Updates</h2>
+      <div class="card">
+        <p>For privacy inquiries or to exercise your rights, email <a href="mailto:myung6024@gmail.com">myung6024@gmail.com</a>. Updates to this policy will be posted on this page with an updated effective date.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>&copy; 2026 RuneANim. All rights reserved.</span>
+    <span>
+      <a href="index.html">Support Hub</a> ·
+      <a href="terms.html">Terms of Service</a> ·
+      <a href="delete-account.html">Account Deletion</a>
+    </span>
+  </footer>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll("[data-set-lang]");
+      function applyLang(lang) {
+        document.documentElement.setAttribute("data-lang", lang);
+        document.documentElement.setAttribute("lang", lang);
+        try { localStorage.setItem("hf_site_lang", lang); } catch (e) {}
+        btns.forEach(function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-set-lang") === lang ? "true" : "false");
+        });
+      }
+      var cur = document.documentElement.getAttribute("data-lang") || "ko";
+      applyLang(cur);
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          applyLang(b.getAttribute("data-set-lang"));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

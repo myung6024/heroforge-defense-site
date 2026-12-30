@@ -1,0 +1,442 @@
+:root {
+  --bg-obsidian: #171210;
+  --bg-forge: #221b17;
+  --bg-slate: #312722;
+  --bg-well: #120e0c;
+  --border-iron: #4a3b33;
+  --border-gold: #9a7428;
+  --ink-parchment: #e7d8b9;
+  --ink-muted: #b5a48b;
+  --gold-bright: #d4a037;
+  --gold-soft: #f0c96d;
+  --crimson: #e05252;
+  --crimson-bg: rgba(155, 44, 44, 0.22);
+  --sky: #6cb6e6;
+  --mint: #5cc98b;
+  --radius: 6px;
+  --max-w: 920px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-obsidian);
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(143, 75, 20, 0.16), transparent 55%),
+    linear-gradient(180deg, #1b1512 0%, #171210 100%);
+  color: var(--ink-parchment);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--gold-soft);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+  color: var(--gold-bright);
+}
+
+code,
+pre,
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.92em;
+}
+
+code {
+  background: var(--bg-well);
+  border: 1px solid var(--border-iron);
+  border-radius: 4px;
+  padding: 0.12em 0.42em;
+  color: var(--gold-soft);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(23, 18, 16, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid var(--border-iron);
+}
+
+.topbar-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 12px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-parchment);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover {
+  text-decoration: none;
+  color: var(--gold-soft);
+}
+
+.brand-crest {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--bg-slate);
+  border: 2px solid var(--gold-bright);
+  border-radius: 4px;
+  color: var(--gold-bright);
+  font-weight: 900;
+  font-size: 0.95rem;
+}
+
+.nav-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nav-link {
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  border: 1px solid transparent;
+}
+
+.nav-link:hover {
+  color: var(--ink-parchment);
+  background: var(--bg-forge);
+  border-color: var(--border-iron);
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: var(--gold-soft);
+  background: var(--bg-slate);
+  border-color: var(--border-gold);
+}
+
+.lang-toggle {
+  display: inline-flex;
+  border: 1px solid var(--border-gold);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--bg-well);
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-muted);
+  padding: 5px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-btn[aria-pressed="true"] {
+  background: var(--gold-bright);
+  color: #171210;
+}
+
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 28px 18px 64px;
+}
+
+.hero-card {
+  background: var(--bg-forge);
+  border: 2px solid var(--border-iron);
+  border-top: 3px solid var(--gold-bright);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  margin-bottom: 22px;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: var(--bg-slate);
+  border: 1px solid var(--border-iron);
+  color: var(--ink-muted);
+}
+
+.badge.gold {
+  border-color: var(--border-gold);
+  color: var(--gold-soft);
+}
+
+.badge.crimson {
+  border-color: var(--crimson);
+  background: var(--crimson-bg);
+  color: #ffb3b3;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  line-height: 1.28;
+  color: var(--gold-soft);
+}
+
+h2 {
+  margin: 28px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-iron);
+  font-size: 1.22rem;
+  color: var(--gold-bright);
+}
+
+h3 {
+  margin: 18px 0 8px;
+  font-size: 1.04rem;
+  color: var(--ink-parchment);
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+ul,
+ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: var(--ink-muted);
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 680px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 1.45rem;
+  }
+}
+
+.card {
+  background: var(--bg-forge);
+  border: 1px solid var(--border-iron);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.card.accent-gold {
+  border-left: 3px solid var(--gold-bright);
+}
+
+.card.accent-crimson {
+  border-color: rgba(224, 82, 82, 0.55);
+  border-left: 3px solid var(--crimson);
+  background: linear-gradient(180deg, rgba(155, 44, 44, 0.14), var(--bg-forge));
+}
+
+.card.accent-sky {
+  border-left: 3px solid var(--sky);
+}
+
+.card-title {
+  margin: 0 0 6px;
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--ink-parchment);
+}
+
+.card-desc {
+  margin: 0 0 12px;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  border: 1px solid var(--border-gold);
+  background: var(--bg-slate);
+  color: var(--gold-soft);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #3e312b;
+  text-decoration: none;
+  color: #fff2cf;
+}
+
+.btn-primary {
+  background: var(--gold-bright);
+  color: #171210;
+  border-color: var(--gold-soft);
+}
+
+.btn-primary:hover {
+  background: var(--gold-soft);
+  color: #171210;
+}
+
+.btn-danger {
+  background: #7f2323;
+  border-color: var(--crimson);
+  color: #ffecec;
+}
+
+.btn-danger:hover {
+  background: #9b2c2c;
+  color: #ffffff;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 16px;
+  border: 1px solid var(--border-iron);
+  border-radius: var(--radius);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-forge);
+  font-size: 0.92rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-iron);
+  vertical-align: top;
+}
+
+th {
+  background: var(--bg-slate);
+  color: var(--gold-soft);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+.callout {
+  padding: 12px 14px;
+  border-radius: 4px;
+  border: 1px solid var(--border-iron);
+  background: var(--bg-well);
+  font-size: 0.93rem;
+  margin: 14px 0;
+}
+
+.callout strong {
+  color: var(--gold-soft);
+}
+
+.steps-box {
+  background: var(--bg-well);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin: 12px 0;
+  font-weight: 700;
+  color: var(--gold-soft);
+}
+
+.template-box {
+  background: var(--bg-well);
+  border: 1px solid var(--border-iron);
+  border-radius: var(--radius);
+  padding: 14px;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.86rem;
+  color: var(--ink-parchment);
+  margin: 12px 0;
+}
+
+.footer {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 20px 18px 40px;
+  border-top: 1px solid var(--border-iron);
+  color: var(--ink-muted);
+  font-size: 0.86rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Progressive enhancement language switcher:
+   Without JS, both languages render cleanly.
+   With JS enabled (.js-lang-ready), only the active language is shown. */
+html.js-lang-ready[data-lang="ko"] [data-lang-section="en"],
+html.js-lang-ready[data-lang="en"] [data-lang-section="ko"] {
+  display: none;
+}
